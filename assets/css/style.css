@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+}
+
+.auth-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+}
+
+.auth-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.auth-brand {
+    font-weight: 800;
+    color: #0d6efd;
+}
+
+.form-control {
+    border-radius: 10px;
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.small-text {
+    font-size: 14px;
+}
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 260px;
+    background: #111827;
+    color: #fff;
+    padding: 25px 20px;
+}
+
+.sidebar-logo {
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.admin-sidebar a {
+    display: block;
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.admin-sidebar a:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+.admin-content {
+    flex: 1;
+    background: #f4f7fb;
+}
+
+.admin-topbar {
+    background: #fff;
+    padding: 18px 30px;
+    border-bottom: 1px solid #e5e7eb;
+}
+/* Final UI Polish */
+
+.card {
+    transition: 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.table th {
+    background: #f8fafc;
+    color: #374151;
+    font-weight: 700;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.admin-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.btn {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.alert {
+    border-radius: 12px;
+}
+
+.admin-sidebar a {
+    transition: 0.2s;
+}
+
+.admin-sidebar a:active {
+    transform: scale(0.97);
+}
+body{
+    background: #e8f5e9 !important;
+}
